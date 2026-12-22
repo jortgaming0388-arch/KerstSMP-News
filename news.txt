@@ -1,23 +1,50 @@
 &6&lKERST SMP NIEUWS
 &7------------------------
+&722 december 2026
 
-&c&lMysterieuze geluiden!
+&c&lMYSTERIE IN DE KELDER
 &fUit de kelder van Jort komen
-&fv vreemde geluiden. Volgens
-&fgetuigen klinkt het alsof iemand
-&fmet een natte vis wordt geslagen.
-&7Onderzoek loopt nog.
+&fsinds kort mysterieuze geluiden.
+&fVolgens omwonenden klinkt het
+&falsof iemand herhaaldelijk met
+&feen natte vis wordt geslagen.
 
-&c&lStan zakt door de vloer!
-&fStan is onverwachts door de vloer
-&fgezakt. De bouwinspectie is
-&finmiddels gewaarschuwd.
+&fJort weigert vooralsnog commentaar
+&fte geven op de situatie.
+&fDe plaatselijke visboer ontkent
+&fiedere betrokkenheid.
+&7Het onderzoek wordt voortgezet.
 
-&a&lPostkantoor in aanbouw
+&c&lSTAN ZAKT DOOR DE VLOER
+&fStan is vandaag onverwachts
+&fdoor de vloer gezakt.
+&fVolgens deskundigen had de vloer
+&fdit niet horen te doen.
+
+&fDe bouwinspectie is inmiddels
+&fgewaarschuwd en onderzoekt of
+&fhet probleem bij de vloer lag
+&fof bij Stan zelf.
+&7De zwaartekracht wordt niet
+&7uitgesloten als verdachte.
+
+&a&lPOSTKANTOOR IN AANBOUW
 &fOnder het huis van Jort wordt
-&fhard gewerkt aan een gloednieuw
-&fpostkantoor. De openingsdatum
-&fis nog onbekend.
+&fhard gewerkt aan het allereerste
+&fpostkantoor van de Kerst SMP.
 
-&6Kerst SMP Nieuws
-&7Altijd bovenop de gebeurtenissen.
+&fInwoners kunnen hier binnenkort
+&fbrieven en pakketjes versturen.
+&fOf deze ook daadwerkelijk
+&faankomen, is nog niet bekend.
+
+&fDe directie belooft een snelle
+&fbezorgservice, tenzij het sneeuwt,
+&fregent of iemand geen zin heeft.
+
+&7De officiële openingsdatum
+&7wordt binnenkort bekendgemaakt.
+
+&6&lKERST SMP NIEUWS
+&7Betrouwbaar nieuws, bij gebrek
+&7aan een betrouwbare nieuwsbron.
