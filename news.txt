@@ -1,13 +1,23 @@
-# Servernieuws
+&6&lKERST SMP NIEUWS
+&7------------------------
 
-## BREAKING: Stan schrikt van sneeuwpop!
+&c&lMysterieuze geluiden!
+&fUit de kelder van Jort komen
+&fv vreemde geluiden. Volgens
+&fgetuigen klinkt het alsof iemand
+&fmet een natte vis wordt geslagen.
+&7Onderzoek loopt nog.
 
-17 december 2026
+&c&lStan zakt door de vloer!
+&fStan is onverwachts door de vloer
+&fgezakt. De bouwinspectie is
+&finmiddels gewaarschuwd.
 
-Er is grote paniek ontstaan op de Kerst SMP nadat Stan oog in oog kwam te staan met een sneeuwpop.
+&a&lPostkantoor in aanbouw
+&fOnder het huis van Jort wordt
+&fhard gewerkt aan een gloednieuw
+&fpostkantoor. De openingsdatum
+&fis nog onbekend.
 
-De sneeuwpop heeft inmiddels laten weten geen kwade bedoelingen te hebben.
-
-De situatie is gelukkig onder controle.
-
-Kerst SMP Nieuws - Altijd als eerste op de hoogte.
+&6Kerst SMP Nieuws
+&7Altijd bovenop de gebeurtenissen.
