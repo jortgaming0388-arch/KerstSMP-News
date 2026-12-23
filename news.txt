@@ -1,49 +1,46 @@
 &6&lKERST SMP NIEUWS
 &7------------------------
-&722 december 2026
+&723 december 2026
 
-&c&lMYSTERIE IN DE KELDER
-&fUit de kelder van Jort komen
-&fsinds kort mysterieuze geluiden.
-&fVolgens omwonenden klinkt het
-&falsof iemand herhaaldelijk met
-&feen natte vis wordt geslagen.
+&c&lVLUGGE JAPIE OVERLEDEN
 
-&fJort weigert vooralsnog commentaar
-&fte geven op de situatie.
-&fDe plaatselijke visboer ontkent
-&fiedere betrokkenheid.
-&7Het onderzoek wordt voortgezet.
+&fMet groot verdriet melden wij
+&fhet overlijden van onze lieve
+&fVlugge Japie.
 
-&c&lSTAN ZAKT DOOR DE VLOER
-&fStan is vandaag onverwachts
-&fdoor de vloer gezakt.
-&fVolgens deskundigen had de vloer
-&fdit niet horen te doen.
+&fSamen met Levi, Thijmen, Niels
+&fen Jort vertrok Japie op een
+&fwereldreis naar Nigeria.
+&fHelaas bleek deze wereldreis
+&fvoor Japie een enkele reis.
 
-&fDe bouwinspectie is inmiddels
-&fgewaarschuwd en onderzoekt of
-&fhet probleem bij de vloer lag
-&fof bij Stan zelf.
-&7De zwaartekracht wordt niet
-&7uitgesloten als verdachte.
+&fDe reisverzekering weigert
+&fvooralsnog iedere uitbetaling.
+&fDe reisorganisatie heeft besloten
+&fvoorlopig geen wereldreizen
+&fmeer aan te bieden.
 
-&a&lPOSTKANTOOR IN AANBOUW
-&fOnder het huis van Jort wordt
-&fhard gewerkt aan het allereerste
-&fpostkantoor van de Kerst SMP.
+&fDe gemeente onderzoekt de
+&fmogelijkheid om een standbeeld
+&fter nagedachtenis te plaatsen.
+&fHet beschikbare budget bedraagt
+&fdrie dirtblokken en een fakkel.
 
-&fInwoners kunnen hier binnenkort
-&fbrieven en pakketjes versturen.
-&fOf deze ook daadwerkelijk
-&faankomen, is nog niet bekend.
+&6&lMEDELEVEN
 
-&fDe directie belooft een snelle
-&fbezorgservice, tenzij het sneeuwt,
-&fregent of iemand geen zin heeft.
+&fOnze gedachten gaan in het bijzonder
+&fuit naar Levi, Thijmen, Niels en Jort.
+&fWij wensen alle vier veel sterkte
+&fmet dit onverwachte verlies en
+&feen veilige terugreis uit Nigeria.
 
-&7De officiële openingsdatum
-&7wordt binnenkort bekendgemaakt.
+&fDe gemeente heeft één minuut
+&fstilte aangekondigd, mits iedereen
+&fzijn voicechat weet te dempen.
+
+&7&lRust zacht, lieve Vlugge Japie.
+&7Je was vlug, maar blijkbaar
+&7niet vlug genoeg.
 
 &6&lKERST SMP NIEUWS
 &7Betrouwbaar nieuws, bij gebrek
